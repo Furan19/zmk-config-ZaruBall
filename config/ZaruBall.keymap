@@ -94,10 +94,10 @@
             bindings =
                 <&to SCROLL>,
                 <&macro_press>,
-                <&mo SCROLL>,
+                <&mo 3>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo SCROLL>;
+                <&mo 3>;
         };
     };
 };
